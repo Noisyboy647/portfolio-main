@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="tbicon.png">
+    <meta name="theme-color" content="#1e3a8a">
+    <script src="js/dark-mode.js" defer></script>
+    <script src="js/script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Oswald:wght@200..700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class=" flex flex-col bg-[url(../images/netwerk-illustratie.webp)] bg-cover bg-center">
+    <header class="flex flex-wrap items-center justify-between  bg-blue-900 px-4 py-16 dark:bg-slate-900">
+        <span class="text-4xl font-bold">FLUXWAVE</span>
+        <button id="themaknop" type="button"
+            class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 dark:border-slate-500">Donkere modus</button>
+
+        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+        <label for="menu-knop"
+            class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 peer-focus-visible:outline-2 md:hidden dark:border-slate-600">Menu</label>
+
+        <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+            <ul class="flex flex-col md:flex-row md:gap-4">
+                <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Home</a></li>
+                <li><a href="project.html" aria-current="page"
+                        class="block px-3  text-blue-600 py-2 rounded-lg font-semibold hover:bg-blue-200 dark:text-sky-300 dark:hover:bg-slate-700">Projecten</a>
+                </li>
+                <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Portfolio</a></li>
+                <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <div class=" px-4">
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 py-8 ">
+
+            <main class="md:col-span-3">
+                <h1 class="mb-4 text-2xl font-bold">Mijn projecten</h1>
+                <article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm dark:bg-slate-800 dark:border-slate-600">
+                    <img src="./images/logo-fluxwave.webp" alt="Het netwerkrek van het thuisnetwerk" width="940" height="513"
+                        class="aspect-video w-full object-cover" />
+                    <div class="p-4">
+                        <h2 class="mb-1 text-xl font-bold">Projecten</h2>
+                        <p class="leading-relaxed">
+                            Welkom op mijn projectenpagina! Op dit moment staat hier nog geen eindresultaat, omdat
+                            ik nog niet effectief begonnen
+                            ben met het bouwen van deze portfolio-website.
+                            Het maken van dit portfolio is namelijk een groot project waar we doorheen het hele
+                            schooljaar stap voor stap aan gaan
+                            werken. De komende tijd ga ik deze website helemaal zelf vanaf de basis opbouwen en
+                            vormgeven.
+                            Om dit te realiseren, gebruik ik Visual Studio Code als mijn vaste code-editor. De
+                            website zelf zal ik gaan schrijven
+                            met behulp van de volgende programmeertalen:
+                            • HTML: Voor het opbouwen van de basisstructuur en de inhoud van de pagina's.
+                            • CSS: Voor de volledige visuele opmaak, zoals het toepassen van mijn eigen huisstijl,
+                            de lay-out en de kleuren.
+                            • JavaScript / Java: Voor het toevoegen van extra functionaliteiten en interactieve
+                            elementen op de website.
+                            Omdat we hier het hele jaar door aan werken, zal deze website (en deze projectenpagina)
+                            de komende maanden steeds verder
+                            groeien en verbeteren. Kom dus zeker later nog eens terug om mijn voortgang en
+                            toekomstige projecten te bekijken!
+
+                        </p>
+                    </div>
+                </article>
+
+                <section class="mt-8 rounded-lg bg-blue-900 p-4 dark:bg-slate-900">
+                    <h2 class="mb-4 text-2xl font-bold">Mijn portfolio in beeld</h2>
+
+                    <div tabindex="0" role="region" aria-label="Slideshow: mijn portfolio in beeld"
+                        class="flex overflow-x-auto overflow-y-hidden snap-x snap-mandatory scroll-smooth motion-reduce:scroll-auto rounded-lg bg-white dark:bg-slate-800 focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+                        <figure id="dia-1" class="w-full shrink-0 snap-center">
+                            <img src="./images/screenshot-startpagina.webp" width="1200" height="675"
+                                alt="Schermafbeelding van mijn startpagina: bovenaan een blauwe balk met FLUXWAVE en het menu, daaronder een blok Over mij met een tekst over mijn interesse in netwerk- en systeembeheer en rechts een kolom met Skills, Korte bio en Social links."
+                                class="aspect-video w-full object-cover">
+                            <figcaption class="px-4 py-3 text-sm">Dia 1 van 3: de startpagina met het blok Over mij</figcaption>
+                        </figure>
+                        <figure id="dia-2" class="w-full shrink-0 snap-center">
+                            <img src="./images/screenshot-projectpagina.webp" width="1200" height="675" loading="lazy"
+                                alt="Schermafbeelding van mijn projectenpagina: onder de titel Mijn projecten staat een groot logo van FLUXWAVE met daaronder een tekst over hoe ik mijn portfolio bouw, met rechts een kolom met Technologieen, 18 / admin van de website en Projectlink."
+                                class="aspect-video w-full object-cover">
+                            <figcaption class="px-4 py-3 text-sm">Dia 2 van 3: de projectenpagina met het logo van FLUXWAVE</figcaption>
+                        </figure>
+                        <figure id="dia-3" class="w-full shrink-0 snap-center">
+                            <img src="./images/screenshot-contactpagina.webp" width="1200" height="675" loading="lazy"
+                                alt="Schermafbeelding van mijn contactpagina: een formulier met velden voor naam, e-mail, gsm-nummer en onderwerp en een keuze hoe je antwoord wil krijgen, met rechts een kolom met E-mail, Locatie en Social media. In het vak Locatie staat een kaart met mijn logo TB."
+                                class="aspect-video w-full object-cover">
+                            <figcaption class="px-4 py-3 text-sm">Dia 3 van 3: de contactpagina met het formulier</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="mt-4 flex justify-center gap-3">
+                        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full bg-white font-semibold dark:bg-slate-800 focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-blue-600"><span class="sr-only">Dia </span>1</a>
+                        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full bg-white font-semibold dark:bg-slate-800 focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-blue-600"><span class="sr-only">Dia </span>2</a>
+                        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full bg-white font-semibold dark:bg-slate-800 focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-blue-600"><span class="sr-only">Dia </span>3</a>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="bg-blue-900 p-4 rounded-lg md:col-span-1 dark:bg-slate-900">
+                <h2 class="font-bold mb-2">Aside</h2>
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="bg-white border border-gray-200 p-4 rounded-lg py-40 dark:bg-slate-800 dark:border-slate-600">
+                        <h2 class="font-bold">Technologieen</h2>
+                    </div>
+                    <div class="bg-white border border-gray-200 p-4 rounded-lg py-40 dark:bg-slate-800 dark:border-slate-600">
+                        <h2 class="font-bold">18 / admin van de website</h2>
+                    </div>
+                    <div class="bg-white border border-gray-200 p-4 rounded-lg py-40 dark:bg-slate-800 dark:border-slate-600">
+                        <h2 class="font-bold">Projectlink</h2>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+
+    </div>
+
+    <footer class="border-t border-blue-200 bg-blue-900 py-12 text-sm dark:bg-slate-900 dark:border-slate-600">
+        <p>&copy; <span data-year>2026</span> Theo Braem · FLUXWAVE — Portfolio</p>
+    </footer>
+</body>
+
+</html>

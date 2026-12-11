@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina niet gevonden</title>
+    <link rel="stylesheet" href="https://theo-braem.netlify.app/css/tailwind.css">
+    <link rel="stylesheet" href="https://theo-braem.netlify.app/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Oswald:wght@200..700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="https://theo-braem.netlify.app/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="https://theo-braem.netlify.app/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="https://theo-braem.netlify.app/tbicon.png">
+    <meta name="theme-color" content="#1e3a8a">
+    <script src="https://theo-braem.netlify.app/js/dark-mode.js" defer></script>
+    <script src="https://theo-braem.netlify.app/js/script.js" defer></script>
+</head>
+
+<body class="flex flex-col bg-[url(../images/netwerk-illustratie.webp)] bg-cover bg-center">
+    <header class="flex flex-wrap items-center justify-between bg-blue-900 px-4 py-16 dark:bg-slate-900">
+        <span class="text-4xl font-bold">FLUXWAVE</span>
+        <button id="themaknop" type="button"
+            class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 dark:border-slate-500">Donkere modus</button>
+
+        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+        <label for="menu-knop"
+            class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+
+        <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+            <ul class="flex flex-col md:flex-row md:gap-4">
+                <li><a href="https://theo-braem.netlify.app/index.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Home</a></li>
+                <li><a href="https://theo-braem.netlify.app/project.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Projecten</a></li>
+                <li><a href="https://theo-braem.netlify.app/portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Portfolio</a></li>
+                <li><a href="https://theo-braem.netlify.app/contact.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="px-4">
+        <main class="my-8 rounded-lg bg-blue-900 p-8 dark:bg-slate-900">
+            <section class="rounded-lg bg-white p-4 py-16 dark:bg-slate-800">
+                <h1 class="mb-4 text-3xl font-bold">Pagina niet gevonden (404)</h1>
+                <p class="mb-6 leading-relaxed">Deze pagina bestaat niet (meer). Misschien is het adres verkeerd getypt of is de pagina verplaatst.</p>
+                <a href="https://theo-braem.netlify.app/index.html"
+                    class="inline-flex rounded-lg bg-blue-700 px-5 py-2 font-semibold text-white">Terug naar de startpagina</a>
+            </section>
+        </main>
+    </div>
+
+    <footer class="border-t border-blue-200 bg-blue-900 py-12 text-sm dark:bg-slate-900 dark:border-slate-600">
+        <p>&copy; <span data-year>2026</span> Theo Braem · FLUXWAVE — Portfolio</p>
+    </footer>
+</body>
+
+</html>
