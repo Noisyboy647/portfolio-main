@@ -7,3 +7,9 @@ body{
     font-weight: 400;
     color: #00D084;
 }
+
+aside {
+    display: flex;
+    flex-direction: column;   
+}
+
