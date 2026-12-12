@@ -29,7 +29,8 @@
     <header class="flex flex-wrap items-center justify-between  bg-blue-900 -100 px-4 py-16 dark:bg-slate-900">
         <span class="text-4xl font-bold ">FLUXWAVE</span>
         <button id="themaknop" type="button"
-            class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 dark:border-slate-500">Donkere modus</button>
+            class="cursor-pointer rounded-lg border border-gray-400 px-3 py-2 dark:border-slate-500">Donkere
+            modus</button>
 
         <input type="checkbox" id="menu-knop" class="peer sr-only" />
         <label for="menu-knop"
@@ -37,10 +38,11 @@
 
         <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
             <ul class="flex flex-col md:flex-row md:gap-4">
-                <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Home</a></li>
-                <li><a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Projecten</a>
-                </li>
-                <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Portfolio</a>
+                <li><a href="index.html"
+                        class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Home</a></li>
+
+                <li><a href="portfolio.html"
+                        class="block px-3 py-2 rounded-lg hover:bg-blue-200 dark:hover:bg-slate-700">Portfolio</a>
                 </li>
                 <li><a href="contact.html" aria-current="page"
                         class="block px-3 py-2 rounded-lg  text-blue-600 font-semibold hover:bg-blue-200 dark:text-sky-300 dark:hover:bg-slate-700">Contact</a>
@@ -49,12 +51,13 @@
         </nav>
     </header>
 
-    
+
     <div class="px-4">
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8 py-8">
             <main class="md:col-span-3">
                 <h1 class="mb-4 text-2xl font-bold">Contact</h1>
-                <form action="#" method="get" class="grid gap-4 md:grid-cols-2 bg-white border rounded-lg p-4 dark:bg-slate-800 dark:border-slate-600">
+                <form action="#" method="get"
+                    class="grid gap-4 md:grid-cols-2 bg-white border rounded-lg p-4 dark:bg-slate-800 dark:border-slate-600">
                     <div>
                         <label for="naam" class="block font-medium">naam <span class="text-red-700 dark:text-red-400"
                                 aria-hidden="true">*</span></label>
@@ -64,15 +67,18 @@
 
                     <div>
                         <div>
-                            <label for="mail" class="block font-medium">e-mail <span class="text-red-700 dark:text-red-400"
-                                    aria-hidden="true">*</span></label>
+                            <label for="mail" class="block font-medium">e-mail <span
+                                    class="text-red-700 dark:text-red-400" aria-hidden="true">*</span></label>
                             <input type="email" id="mail" name="email" required autocomplete="email"
                                 aria-describedby="mail-hulp"
                                 class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:bg-slate-800 dark:border-slate-600">
-                            <p id="mail-hulp" class="mt-1 text-sm text-gray-600 dark:text-slate-300">Vul een e-mailadres in zoals
+                            <p id="mail-hulp" class="mt-1 text-sm text-gray-600 dark:text-slate-300">Vul een e-mailadres
+                                in zoals
                                 naam@voorbeeld.be.
                             </p>
-                            <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block dark:text-red-400">Dit
+                            <p
+                                class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block dark:text-red-400">
+                                Dit
                                 e-mailadres
                                 klopt niet. Vul
                                 het in zoals naam@voorbeeld.be.</p>
@@ -81,9 +87,9 @@
 
                     </div>
 
-                   
 
-                   
+
+
 
 
                     <div class="class= md:col-span-2 grid">
@@ -91,16 +97,19 @@
 
 
 
-                     
+
 
                         <div>
-                            <label for="bericht" class="block font-medium">je bericht <span class="text-red-700 dark:text-red-400"
-                                    aria-hidden="true">*</span></label>
+                            <label for="bericht" class="block font-medium">je bericht <span
+                                    class="text-red-700 dark:text-red-400" aria-hidden="true">*</span></label>
                             <textarea id="bericht" name="bericht" rows="5" required minlength="10"
                                 aria-describedby="bericht-hulp"
                                 class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:bg-slate-800 dark:border-slate-600"></textarea>
-                            <p id="bericht-hulp" class="mt-1 text-sm text-gray-600 dark:text-slate-300">Schrijf minstens tien tekens.</p>
-                            <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block dark:text-red-400">Je bericht
+                            <p id="bericht-hulp" class="mt-1 text-sm text-gray-600 dark:text-slate-300">Schrijf minstens
+                                tien tekens.</p>
+                            <p
+                                class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block dark:text-red-400">
+                                Je bericht
                                 is te
                                 kort. Schrijf
                                 minstens tien tekens.</p>
@@ -155,21 +164,25 @@
             <aside class="bg-blue-900 p-4 rounded-lg md:col-span-1 dark:bg-slate-900">
                 <h2 class="font-bold mb-2">Aside</h2>
                 <div class="grid grid-cols-1 grid-rows-3 gap-4 flex-1 random">
-                    <div class="bg-white border border-gray-200 p-4 rounded-lg py-8 dark:bg-slate-800 dark:border-slate-600">
+                    <div
+                        class="bg-white border border-gray-200 p-4 rounded-lg py-8 dark:bg-slate-800 dark:border-slate-600">
                         <h2 class="font-bold ">E-mail</h2>
                     </div>
-                    <div class="bg-white border border-gray-200 p-4 rounded-lg py-8 dark:bg-slate-800 dark:border-slate-600">
+                    <div
+                        class="bg-white border border-gray-200 p-4 rounded-lg py-8 dark:bg-slate-800 dark:border-slate-600">
                         <h2 class="font-bold ">Locatie</h2>
                         <div id="kaart" class="mt-2 h-64 w-full rounded-lg"></div>
                     </div>
-                    <div class="bg-white border border-gray-200 p-4 rounded-lg py-8 dark:bg-slate-800 dark:border-slate-600">
+                    <div
+                        class="bg-white border border-gray-200 p-4 rounded-lg py-8 dark:bg-slate-800 dark:border-slate-600">
                         <h2 class="font-bold ">Social media</h2>
                     </div>
                 </div>
             </aside>
         </div>
 
-        <footer class="border-t border-blue-200  bg-blue-900 -300 py-12 text-sm  dark:bg-slate-900 dark:border-slate-600">
+        <footer
+            class="border-t border-blue-200  bg-blue-900 -300 py-12 text-sm  dark:bg-slate-900 dark:border-slate-600">
             <p>&copy; <span data-year>2026</span> Theo Braem · FLUXWAVE — Portfolio</p>
         </footer>
 
