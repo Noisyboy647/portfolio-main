@@ -81,31 +81,9 @@
 
                     </div>
 
-                    <div>
-                        <label for="gsm" class="block font-medium">gsm-nummer</label>
-                        <input type="tel" id="gsm" name="gsm" autocomplete="tel" pattern="04[0-9]{8}"
-                            title="Tien cijfers, beginnend met 04, zonder spaties" aria-describedby="gsm-hulp"
-                            class="mt-1 w-full rounded-lg border border-gray-400 px-3 py-2 dark:border-slate-600">
-                        <p id="gsm-hulp" class="mt-1 text-sm text-gray-600 dark:text-slate-300">Niet verplicht. Schrijf tien cijfers zonder
-                            spaties,
-                            bijvoorbeeld 0412345678.</p>
-                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block dark:text-red-400">schrijf je
-                            gsm-nummer
-                            zonder spaties: 0412345678
-                        </p>
+                   
 
-                    </div>
-
-                    <div>
-                        <label for="onderwerp" class="block font-medium">Onderwerp</label>
-                        <select id="onderwerp" name="onderwerp"
-                            class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-3 mb-5 dark:bg-slate-800 dark:border-slate-600">
-                            <option value="">Maak een keuze</option>
-                            <option value="stage">Stage</option>
-                            <option value="project">Project</option>
-                            <option value="vraag">Een vraag</option>
-                        </select>
-                    </div>
+                   
 
 
                     <div class="class= md:col-span-2 grid">
@@ -113,19 +91,7 @@
 
 
 
-                        <fieldset class="mb-10 rounded-lg border p-4 border-gray-400 dark:border-slate-600">
-                            <legend class="font-medium">Hoe wil je antwoord krijgen?</legend>
-                            <div class="mt-2 flex items-center gap-2">
-                                <input type="radio" id="via-mail" name="antwoord" value="mail" checked
-                                    class="size-5 accent-blue-700">
-                                <label for="via-mail">per e-mail</label>
-                            </div>
-                            <div class="mt-2 flex items-center gap-2">
-                                <input type="radio" id="via-tel" name="antwoord" value="telefoon" class="size-5
-    accent-blue-700">
-                                <label for="via-tel">per telefoon</label>
-                            </div>
-                        </fieldset>
+                     
 
                         <div>
                             <label for="bericht" class="block font-medium">je bericht <span class="text-red-700 dark:text-red-400"
@@ -188,7 +154,7 @@
 
             <aside class="bg-blue-900 p-4 rounded-lg md:col-span-1 dark:bg-slate-900">
                 <h2 class="font-bold mb-2">Aside</h2>
-                <div class="grid grid-cols-1 gap-4">
+                <div class="grid grid-cols-1 grid-rows-3 gap-4 flex-1 random">
                     <div class="bg-white border border-gray-200 p-4 rounded-lg py-8 dark:bg-slate-800 dark:border-slate-600">
                         <h2 class="font-bold ">E-mail</h2>
                     </div>

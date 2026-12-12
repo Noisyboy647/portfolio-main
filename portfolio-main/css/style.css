@@ -13,3 +13,8 @@ aside {
     flex-direction: column;   
 }
 
+.random{
+    flex: 1;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
