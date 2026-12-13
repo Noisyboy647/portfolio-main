@@ -19,3 +19,12 @@ aside {
     grid-template-rows: 1fr 1fr 1fr;
 }
 
+
+
+/* Contrast (kleurenpalet uit mijn ontwerpdocument: #1A365D, #FFFFFF, #00D084).
+   Groen #00D084 op wit haalt maar 2,03 op 1. In de witte blokken (lichte stand)
+   staat de tekst daarom in mijn donkerblauw #1A365D: 12,14 op 1.
+   Groen #00D084 blijft op de blauwe achtergrond (5,11 op 1). */
+html:not(.dark) .bg-white {
+    color: #1A365D;
+}
