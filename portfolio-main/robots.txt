@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theo-braem.netlify.app/sitemap.xml
