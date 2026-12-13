@@ -6,6 +6,7 @@ body{
     font-style: normal;
     font-weight: 400;
     color: #00D084;
+    background-image: url("../images/logo.png");
 }
 
 aside {
